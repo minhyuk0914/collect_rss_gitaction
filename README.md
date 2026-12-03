@@ -1,11 +1,11 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-01)
+## LLM 공식 블로그 업데이트 (2026-12-03)
 
 ### OpenAI
-- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) (Tue, 01 Dec 2026 16:30:00 GMT)
-- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) (Mon, 30 Nov 2026 08:00:00 GMT)
-- [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) (Mon, 30 Nov 2026 00:00:00 GMT)
+- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) (Wed, 02 Dec 2026 20:00:00 GMT)
+- [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest) (Wed, 02 Dec 2026 20:00:00 GMT)
+- [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) (Wed, 02 Dec 2026 01:05:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
