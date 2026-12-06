@@ -1,11 +1,11 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-05)
+## LLM 공식 블로그 업데이트 (2026-12-06)
 
 ### OpenAI
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) (Sat, 05 Dec 2026 09:00:00 GMT)
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) (Fri, 04 Dec 2026 16:00:00 GMT)
 - [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) (Fri, 04 Dec 2026 00:00:00 GMT)
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) (Thu, 03 Dec 2026 12:00:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
