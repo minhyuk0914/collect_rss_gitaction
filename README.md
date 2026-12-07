@@ -1,6 +1,6 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-06)
+## LLM 공식 블로그 업데이트 (2026-12-07)
 
 ### OpenAI
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) (Sat, 05 Dec 2026 09:00:00 GMT)
