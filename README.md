@@ -1,17 +1,17 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-09)
+## LLM 공식 블로그 업데이트 (2026-12-10)
 
 ### OpenAI
-- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) (Tue, 08 Dec 2026 18:00:00 GMT)
-- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) (Tue, 08 Dec 2026 08:00:00 GMT)
-- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) (Tue, 08 Dec 2026 05:00:00 GMT)
+- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) (Thu, 10 Dec 2026 15:00:00 GMT)
+- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) (Thu, 10 Dec 2026 14:00:00 GMT)
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) (Wed, 09 Dec 2026 18:00:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
 
 ### Google AI
-- [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) (Tue, 08 Dec 2026 17:00:00 +0000)
-- [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) (Tue, 08 Dec 2026 17:00:00 +0000)
-- [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) (Mon, 07 Dec 2026 18:00:00 +0000)
+- [Our work with the Farm Bureau to support U.S. farmers](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/) (Thu, 10 Dec 2026 16:00:00 +0000)
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) (Wed, 09 Dec 2026 22:30:00 +0000)
+- [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) (Wed, 09 Dec 2026 17:00:00 +0000)
 
