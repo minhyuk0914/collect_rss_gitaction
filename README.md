@@ -1,17 +1,17 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-10)
+## LLM 공식 블로그 업데이트 (2026-12-11)
 
 ### OpenAI
+- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) (Fri, 11 Dec 2026 00:00:00 GMT)
 - [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) (Thu, 10 Dec 2026 15:00:00 GMT)
 - [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) (Thu, 10 Dec 2026 14:00:00 GMT)
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) (Wed, 09 Dec 2026 18:00:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
 
 ### Google AI
-- [Our work with the Farm Bureau to support U.S. farmers](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/) (Thu, 10 Dec 2026 16:00:00 +0000)
-- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) (Wed, 09 Dec 2026 22:30:00 +0000)
-- [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) (Wed, 09 Dec 2026 17:00:00 +0000)
+- [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) (Thu, 10 Dec 2026 17:00:00 +0000)
+- [Playground is expanding to more countries and languages around the world.](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/) (Thu, 10 Dec 2026 17:00:00 +0000)
+- [Search Live adds new visual responses for your voice conversations.](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/) (Thu, 10 Dec 2026 17:00:00 +0000)
 
