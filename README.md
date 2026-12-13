@@ -1,6 +1,6 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-12)
+## LLM 공식 블로그 업데이트 (2026-12-13)
 
 ### OpenAI
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) (Fri, 11 Dec 2026 19:00:00 GMT)
