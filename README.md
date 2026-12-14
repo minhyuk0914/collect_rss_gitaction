@@ -1,11 +1,11 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-13)
+## LLM 공식 블로그 업데이트 (2026-12-14)
 
 ### OpenAI
+- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) (Mon, 14 Dec 2026 20:00:00 GMT)
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) (Fri, 11 Dec 2026 19:00:00 GMT)
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) (Fri, 11 Dec 2026 00:00:00 GMT)
-- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) (Thu, 10 Dec 2026 15:00:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
