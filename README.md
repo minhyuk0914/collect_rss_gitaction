@@ -1,17 +1,17 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-14)
+## LLM 공식 블로그 업데이트 (2026-12-15)
 
 ### OpenAI
-- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) (Mon, 14 Dec 2026 20:00:00 GMT)
-- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) (Fri, 11 Dec 2026 19:00:00 GMT)
-- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) (Fri, 11 Dec 2026 00:00:00 GMT)
+- [The judgement bubble](https://openai.com/index/the-judgement-bubble) (Tue, 15 Dec 2026 18:00:00 GMT)
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) (Tue, 15 Dec 2026 18:00:00 GMT)
+- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) (Tue, 15 Dec 2026 06:00:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
 
 ### Google AI
-- [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) (Thu, 10 Dec 2026 17:00:00 +0000)
-- [Playground is expanding to more countries and languages around the world.](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/) (Thu, 10 Dec 2026 17:00:00 +0000)
-- [Search Live adds new visual responses for your voice conversations.](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/) (Thu, 10 Dec 2026 17:00:00 +0000)
+- [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) (Tue, 15 Dec 2026 18:00:00 +0000)
+- [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Tue, 15 Dec 2026 17:30:00 +0000)
+- [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) (Tue, 15 Dec 2026 15:00:00 +0000)
 
