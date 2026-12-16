@@ -1,11 +1,11 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-15)
+## LLM 공식 블로그 업데이트 (2026-12-16)
 
 ### OpenAI
-- [The judgement bubble](https://openai.com/index/the-judgement-bubble) (Tue, 15 Dec 2026 18:00:00 GMT)
+- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) (Wed, 16 Dec 2026 00:00:00 GMT)
 - [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) (Tue, 15 Dec 2026 18:00:00 GMT)
-- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) (Tue, 15 Dec 2026 06:00:00 GMT)
+- [The judgement bubble](https://openai.com/index/the-judgement-bubble) (Tue, 15 Dec 2026 18:00:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
