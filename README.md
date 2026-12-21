@@ -1,6 +1,6 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-20)
+## LLM 공식 블로그 업데이트 (2026-12-21)
 
 ### OpenAI
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) (Fri, 18 Dec 2026 11:30:00 GMT)
