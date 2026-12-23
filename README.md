@@ -1,11 +1,11 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2026-12-22)
+## LLM 공식 블로그 업데이트 (2026-12-23)
 
 ### OpenAI
-- [Introducing OpenAI Voyager](https://openai.com/index/voyager) (Mon, 21 Dec 2026 14:00:00 GMT)
-- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) (Mon, 21 Dec 2026 06:00:00 GMT)
-- [The next generation of game development](https://openai.com/index/next-generation-game-development) (Mon, 21 Dec 2026 05:44:00 GMT)
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) (Tue, 22 Dec 2026 19:00:00 GMT)
+- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) (Tue, 22 Dec 2026 12:00:00 GMT)
+- [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) (Tue, 22 Dec 2026 00:00:00 GMT)
 
 ### Anthropic
 - 최근 소식이 없습니다.
