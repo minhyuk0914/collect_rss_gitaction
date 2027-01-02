@@ -1,6 +1,6 @@
 # My LLM Knowledge Base
 
-## LLM 공식 블로그 업데이트 (2027-01-01)
+## LLM 공식 블로그 업데이트 (2027-01-02)
 
 ### OpenAI
 - [Animating worlds](https://openai.com/index/animating-worlds) (Wed, 23 Dec 2026 00:00:00 GMT)
